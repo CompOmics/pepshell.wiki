@@ -38,6 +38,7 @@ The start-up screen allows you to choose between two data import options:
 You can also select some options that affect the start-up of PepShell, for example the memory consumption and whether the presence of CP-DT libraries install should be checked for at start-up.
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Loading data from a local data file
 
