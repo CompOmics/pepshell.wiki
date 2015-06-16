@@ -13,7 +13,7 @@ Other than these basic requirements, PepShell is system independent.
 
 ##System settings
 
-  * We recommend starting at 64 megabytes of RAM (this can be set to a different number in the !PepShell configuration depending on the size of the experiment and the requested descriptive data).
+  * We recommend starting at 64 megabytes of RAM (this can be set to a different number in the PepShell configuration depending on the size of the experiment and the requested descriptive data).
   * As PepShell creates temporary files during an experiment comparison, it is not recommended to run PepShell on a full disk.
 
 To enable most of the advanced features, an internet connection is required. However this is optional and all data can be delivered by offline resources as well.
@@ -85,7 +85,7 @@ PepShell can display structural data related to a protein, if there is a data so
 
 http://wiki.pepshell.googlecode.com/git/login_3.png
 
-If you do not have access to a structure database, just press the _skip login_ button and !PepShell will try to retrieve as much information from external sources as possible. This will take you to the experiment selection screen. 
+If you do not have access to a structure database, just press the _skip login_ button and PepShell will try to retrieve as much information from external sources as possible. This will take you to the experiment selection screen. 
 
 [Go to top of page](#table-of-contents)
 ----
@@ -185,13 +185,13 @@ Should you be experiencing problems with PepShell, please feel free to create a 
 
 ##Memory management
 
-On average, !PepShell is pretty light on memory, but if the standard settings prove to be inadequate, they can be changed in the _JavaOpts_ file in the config folder (_Pepshellfolder/config/JavaOpts_)
+On average, PepShell is pretty light on memory, but if the standard settings prove to be inadequate, they can be changed in the _JavaOpts_ file in the config folder (_Pepshellfolder/config/JavaOpts_)
 
-The `–Xmx` option sets the maximum amount of memory !PepShell is allowed to reserve. If PepShell should attempt to exceed this value, it will stop functioning. In such a rare case, !PepShell will try to communicate this failure to allocate additional memory to the user. 
+The `–Xmx` option sets the maximum amount of memory PepShell is allowed to reserve. If PepShell should attempt to exceed this value, it will stop functioning. In such a rare case, PepShell will try to communicate this failure to allocate additional memory to the user. 
 
 ##Disk space management
 
-As !PepShell uses temporary files (e.g., for CP-DT analyses), it requires at least some available disk space. Note that PepShell will clean up these temporary files after processing.
+As PepShell uses temporary files (e.g., for CP-DT analyses), it requires at least some available disk space. Note that PepShell will clean up these temporary files after processing.
 
 PepShell also creates some configuration files in the home folder of the current user (_~home/.compomics/pepshell_)
 
@@ -205,7 +205,7 @@ For a detailed guide on how to expand the functionality and make alterations to 
 ----
 =An example=
 
-On the PepShell website, a real dataset which will be used in this section as a demo that walks the potential user through !PepShell can be found. This dataset can also be found [http://genesis.ugent.be/pepshell/testfiles/ here].
+On the PepShell website, a real dataset which will be used in this section as a demo that walks the potential user through PepShell can be found. This dataset can also be found [http://genesis.ugent.be/pepshell/testfiles/ here].
 
 ##Biological background of the dataset
 
@@ -237,7 +237,7 @@ Two additional files, the annotation file and fasta-file of the recombinant B-Ra
 
 PepShell can be retrieved through the _download PepShell_ button at the project website and requires Java 1.8 or higher. After unzipping the PepShell folder, PepShell is ready for usage by opening the _pepshell-program-0.9.jar_ file.
 
-##Loading data into !PepShell
+##Loading data into PepShell
 
 Because this example is file based, this option is chosen to start PepShell.
 
