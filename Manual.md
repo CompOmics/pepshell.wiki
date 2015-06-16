@@ -48,7 +48,7 @@ Supported formats are identified by their extension. PepShell currently supports
 
 In order to load such unsupported format files, it is sufficient if you provide metadata about your file(s) so PepShell can read these files. More details about adding metadata can be found [#Adding_metadata_about_files here]. Do note that while this approach for reading data files offers considerable flexibility regarding the formatting, highly heterogeneous data will most likely not be parseable. PepShell will currently read only text files, so spreadsheet files should first be _saved as_ or exported in a tab-delimited or similarly formatted text file. 
 
-Do note that an [example data file](http://genesis.ugent.be/pepshell/testfiles/) is provided [see](#an-example-further).
+Do note that an [example data file](http://genesis.ugent.be/pepshell/testfiles/) is provided see [further](#an-example).
 
 ##Loading multiple experiments from multiple files
 
@@ -74,7 +74,7 @@ If your file type is not supported automatically, it is possible to provide PepS
 
 ##Connecting to a proteomics database
 
-PepShell supports data stored in an [https://code.google.com/p/ms-lims/ ms-lims] database out of the box, while [https://code.google.com/p/colims/ colims] support is currently being implemented as well. 
+PepShell supports data stored in an [ms-lims](https://github.com/compomics/ms-lims/) database out of the box, while [colims](https://github.com/compomics/colims/) support is currently being implemented as well. 
 
 For the inclusion of another database, you can contact the developers, or you can build your own importer if desired.
 
