@@ -1,3 +1,4 @@
+#Table of contents
 ----
 #PepShell description, requirements, and first start-up
 
@@ -36,7 +37,7 @@ The start-up screen allows you to choose between two data import options:
 
 You can also select some options that affect the start-up of PepShell, for example the memory consumption and whether the presence of CP-DT libraries install should be checked for at start-up.
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Loading data from a local data file
 
@@ -66,7 +67,7 @@ If your file type is not supported automatically, it is possible to provide PepS
 
 http://wiki.pepshell.googlecode.com/git/meta_data_1.png
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Loading data from a database
 
@@ -86,7 +87,7 @@ http://wiki.pepshell.googlecode.com/git/login_3.png
 
 If you do not have access to a structure database, just press the _skip login_ button and !PepShell will try to retrieve as much information from external sources as possible. This will take you to the experiment selection screen. 
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Selecting experiments
 
@@ -124,7 +125,7 @@ Adding additional steps
 
 Own defined steps can be added to PepShell. This is described in detail [DeveloperManual here] with an example to follow. 
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Experiment comparison tab page
 
@@ -154,7 +155,7 @@ This view shows the sequence of the protein so the peptides can be seen in their
 
 http://wiki.pepshell.googlecode.com/git/comparison_sequence.png
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Structure tab page
 
@@ -164,7 +165,7 @@ The display can be exported to an image file, as well as the PDB file used.
 
 http://wiki.pepshell.googlecode.com/git/structure.png
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Statistics tab page
 
@@ -172,7 +173,7 @@ This tab page shows various statistics about the selected protein, including a c
 
 http://wiki.pepshell.googlecode.com/git/statistics.png
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Tweaking PepShell
 
@@ -194,13 +195,13 @@ As !PepShell uses temporary files (e.g., for CP-DT analyses), it requires at lea
 
 PepShell also creates some configuration files in the home folder of the current user (_~home/.compomics/pepshell_)
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #Expanding on the base program (plugins and modding)
 
 For a detailed guide on how to expand the functionality and make alterations to the source code, please look [DeveloperManual here].
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 =An example=
 
@@ -282,7 +283,7 @@ http://wiki.pepshell.googlecode.com/git/comparison_experiments_example.png
 
 The experiment title can be changed by clicking on this title. The identified peptides can either be colored according to the peak intensity or light over heavy labelled ratio.
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
 #References#
 
@@ -295,5 +296,5 @@ The experiment title can be changed by clicking on this title. The identified pe
   * Peyssonnaux C, Eychene A (2001) The Raf/MEK/ERK pathway: new concepts of activation. ''Biol Cell'' 93, 53-62.
   * Zhang J, Yang PL, Gray NS (2009) Targeting cancer with small molecule kinase inhibitors. ''Nat Rev Cancer'' 9, 28-39.
 
-[#Table_of_contents Go to top of page]
+[Go to top of page](#table-of-contents)
 ----
