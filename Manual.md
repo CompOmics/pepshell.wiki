@@ -89,6 +89,7 @@ http://wiki.pepshell.googlecode.com/git/login_3.png
 If you do not have access to a structure database, just press the _skip login_ button and PepShell will try to retrieve as much information from external sources as possible. This will take you to the experiment selection screen. 
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Selecting experiments
 
@@ -127,6 +128,7 @@ Adding additional steps
 Own defined steps can be added to PepShell. This is described in detail [DeveloperManual here] with an example to follow. 
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Experiment comparison tab page
 
@@ -157,6 +159,7 @@ This view shows the sequence of the protein so the peptides can be seen in their
 http://wiki.pepshell.googlecode.com/git/comparison_sequence.png
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Structure tab page
 
@@ -167,6 +170,7 @@ The display can be exported to an image file, as well as the PDB file used.
 http://wiki.pepshell.googlecode.com/git/structure.png
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Statistics tab page
 
@@ -175,6 +179,7 @@ This tab page shows various statistics about the selected protein, including a c
 http://wiki.pepshell.googlecode.com/git/statistics.png
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Tweaking PepShell
 
@@ -197,12 +202,14 @@ As PepShell uses temporary files (e.g., for CP-DT analyses), it requires at leas
 PepShell also creates some configuration files in the home folder of the current user (_~home/.compomics/pepshell_)
 
 [Go to top of page](#table-of-contents)
+
 ----
 #Expanding on the base program (plugins and modding)
 
 For a detailed guide on how to expand the functionality and make alterations to the source code, please look [DeveloperManual here].
 
 [Go to top of page](#table-of-contents)
+
 ----
 =An example=
 
@@ -285,6 +292,7 @@ http://wiki.pepshell.googlecode.com/git/comparison_experiments_example.png
 The experiment title can be changed by clicking on this title. The identified peptides can either be colored according to the peak intensity or light over heavy labelled ratio.
 
 [Go to top of page](#table-of-contents)
+
 ----
 #References#
 
@@ -298,4 +306,3 @@ The experiment title can be changed by clicking on this title. The identified pe
   * Zhang J, Yang PL, Gray NS (2009) Targeting cancer with small molecule kinase inhibitors. ''Nat Rev Cancer'' 9, 28-39.
 
 [Go to top of page](#table-of-contents)
-----
