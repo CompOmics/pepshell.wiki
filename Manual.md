@@ -54,7 +54,7 @@ Do note that an [example data file](http://genesis.ugent.be/pepshell/testfiles/)
 
 A series of experiments or experimental repeats that have been split up in separate files can be added separately or in batch and will be considered as separate experiments as far as further processing in PepShell is concerned.
 
-![](https://github.com/pepshell/wiki/select_files_1.png)
+![select_files_1](https://github.com/pepshell/wiki/select_files_1.png)
 
 Loading multiple experiments from a single file
 
