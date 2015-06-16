@@ -48,7 +48,7 @@ Supported formats are identified by their extension. PepShell currently supports
 
 In order to load such unsupported format files, it is sufficient if you provide metadata about your file(s) so PepShell can read these files. More details about adding metadata can be found [#Adding_metadata_about_files here]. Do note that while this approach for reading data files offers considerable flexibility regarding the formatting, highly heterogeneous data will most likely not be parseable. PepShell will currently read only text files, so spreadsheet files should first be _saved as_ or exported in a tab-delimited or similarly formatted text file. 
 
-Do note that an [example data file](http://genesis.ugent.be/pepshell/testfiles/) is provided (see [#An_example further]).
+Do note that an [example data file](http://genesis.ugent.be/pepshell/testfiles/) is provided [see](#an-example-further).
 
 ##Loading multiple experiments from multiple files
 
