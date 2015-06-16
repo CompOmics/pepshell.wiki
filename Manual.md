@@ -28,7 +28,7 @@ On start-up, PepShell will also try to check if a new version is available and w
  
 ##Start-up screen
 
-http://wiki.pepshell.googlecode.com/git/login_1.png
+![](https://github.com/compomics/pepshell/wiki/login_1.png)
 
 The start-up screen allows you to choose between two data import options:
 
@@ -60,13 +60,13 @@ Loading multiple experiments from a single file
 
 If a file contains multiple experiments, metadata must be added about the partitioning of these experiments in the file so that these might be parsed properly. The data will then be split up during further processing into separate experiments.
 
-http://wiki.pepshell.googlecode.com/git/select_files_2.png
+![](https://github.com/compomics/pepshell/wiki/select_files_2.png)
 
 ##Adding metadata about files
 
 If your file type is not supported automatically, it is possible to provide PepShell with the formatting of your file to have it import the data. This can be done by clicking the _add additional information…_ info button in the experiment selection window.
 
-http://wiki.pepshell.googlecode.com/git/meta_data_1.png
+![](https://github.com/compomics/pepshell/wiki/meta_data_1.png)
 
 [Go to top of page](#table-of-contents)
 ----
@@ -78,13 +78,13 @@ PepShell supports data stored in an [https://code.google.com/p/ms-lims/ ms-lims]
 
 For the inclusion of another database, you can contact the developers, or you can build your own importer if desired.
 
-http://wiki.pepshell.googlecode.com/git/login_2.png
+![](https://github.com/compomics/pepshell/wiki/login_2.png)
 
 ##Connecting to the (optional) structural database
 
 PepShell can display structural data related to a protein, if there is a data source to provide these data. There is an in-house database implementation that was used as a proof-of-concept (and has been integrated into standard use). This is why there is a request for a second login; this can be ignored by pressing the _skip login_ button in case of absence of a structural database. Again, should you want to provide your own implementation, you can either contact the developers or build your own implementation.
 
-http://wiki.pepshell.googlecode.com/git/login_3.png
+![](https://github.com/compomics/pepshell/wiki/login_3.png)
 
 If you do not have access to a structure database, just press the _skip login_ button and PepShell will try to retrieve as much information from external sources as possible. This will take you to the experiment selection screen. 
 
@@ -95,7 +95,7 @@ If you do not have access to a structure database, just press the _skip login_ b
 
 Once the experimental data are loaded in PepShell, the experiment selection screen is presented, with the extracted experiments displayed in the list on the left hand side. 
 
-http://wiki.pepshell.googlecode.com/git/select_projects_1.png
+![](https://github.com/compomics/pepshell/wiki/select_projects_1.png)
 
 This window allows the selection of the reference experiment; i.e., the experiment that all other selected experiments will be compared to. Typically, the reference represents control conditions, while the other experiments represent different conditions, such as treatment with different molecules.
 
@@ -107,7 +107,7 @@ Grouping experiments in PepShell implies that these experiments should be treate
 
 ##Optional data loading steps
 
-http://wiki.pepshell.googlecode.com/git/select_projects_2.png
+![](https://github.com/compomics/pepshell/wiki/select_projects_2.png)
 
 ###PepShell offers optional loading steps
 
@@ -119,7 +119,7 @@ By default, PepShell will follow a standard series of steps to get the relevant 
 
 The order of execution can sometimes be important as the result of one step can rely on another. All optional loading steps are executed after PepShell has collected all the data about the experiments from the input files or database, and are executed sequentially as they are ordered in the optional loading steps window.
 
-http://wiki.pepshell.googlecode.com/git/data_retrieval.png
+![](https://github.com/compomics/pepshell/wiki/data_retrieval.png)
 
 In the above example, the accession masking (forcing PepShell to display an accession number as a different accession number while maintaining the original accession number internally) is performed before the filtering step. This means that any masked protein will be treated as the masked accession number during the filtering step. 
 
@@ -134,13 +134,13 @@ Own defined steps can be added to PepShell. This is described in detail [Develop
 
 This tab page is primarily intended to make comparisons between the results of different experiments, and to provide a broader context to the collected data.
 
-http://wiki.pepshell.googlecode.com/git/comparison_main.png
+![](https://github.com/compomics/pepshell/wiki/comparison_main.png)
 
 ##Reference view
 
 The reference part of the experiment comparison tab page contains all the information about the protein in the reference experiment, the peptide locations and their intensity (if any) and ratios (if any). It also shows secondary information to help paint a complete picture such as domain locations or theoretical cleavage sites, among others. 
 
-http://wiki.pepshell.googlecode.com/git/comparison_reference.png
+![](https://github.com/compomics/pepshell/wiki/comparison_reference.png)
 
 Data obtained from the PDB files are updated automatically when another available PDB file is selected for the protein in the dropdown menu. Note that the dropdown selection is only enabled when a secondary information source is chosen that actually uses the PDB file as a source.
 
@@ -150,13 +150,13 @@ The CP-DT analysis only shows the probable tryptic cleavage locations in the pro
 
 This view shows the selected protein (if it was found in the experiment), its peptides, and the peptide ratio or intensity.
 
-http://wiki.pepshell.googlecode.com/git/comparison_experiments.png
+![](https://github.com/compomics/pepshell/wiki/comparison_experiments.png)
 
 ##Sequence view
 
 This view shows the sequence of the protein so the peptides can be seen in their amino acid context, along with domain annotations. Peptides are shown in blue, and domains are shown in orange. Peptides have priority over domains.
 
-http://wiki.pepshell.googlecode.com/git/comparison_sequence.png
+![](https://github.com/compomics/pepshell/wiki/comparison_sequence.png)
 
 [Go to top of page](#table-of-contents)
 
@@ -167,7 +167,7 @@ The structure tab page shows the protein with its peptides in the known 3D confo
 
 The display can be exported to an image file, as well as the PDB file used.
 
-http://wiki.pepshell.googlecode.com/git/structure.png
+![](https://github.com/compomics/pepshell/wiki/structure.png)
 
 [Go to top of page](#table-of-contents)
 
@@ -176,7 +176,7 @@ http://wiki.pepshell.googlecode.com/git/structure.png
 
 This tab page shows various statistics about the selected protein, including a comparison between the ratios of every experiment, the specific comparison between two experiments, or the CP-DT cleavage probabilities for the theoretical peptides obtained from the protein sequence.
 
-http://wiki.pepshell.googlecode.com/git/statistics.png
+![](https://github.com/compomics/pepshell/wiki/statistics.png)
 
 [Go to top of page](#table-of-contents)
 
@@ -249,25 +249,25 @@ PepShell can be retrieved through the _download PepShell_ button at the project 
 
 Because this example is file based, this option is chosen to start PepShell.
 
-http://wiki.pepshell.googlecode.com/git/select_files_3.png
+![](https://github.com/compomics/pepshell/wiki/select_files_3.png)
 
 The example data set can be downloaded as multiple files or as a single file. Here, we will illustrate the usage of multiple files. Therefore, because the reference experiment is in a separate file (_reference.txt_), this box has to be checked. The reference experiment and the comparison experiments can now be loaded:
 
-http://wiki.pepshell.googlecode.com/git/select_files_4.png
+![](https://github.com/compomics/pepshell/wiki/select_files_4.png)
 
 In the case the data are in a single file, the _reference experiment in separate file_ box has to be unchecked. This allows the data to be loaded as a single file. Once the data are loaded, metadata can be added:
 
-http://wiki.pepshell.googlecode.com/git/meta_data_2.png
+![](https://github.com/compomics/pepshell/wiki/meta_data_2.png)
 
 For the example data set, an annotation file can be loaded (_Annotation Files/load annotations_). This file contains the column information. These metadata can also be added manually. Next, the experiments to which the metadata apply have to be selected. In the case of the example data set, all experiments have to be selected. If several analyses with the same metadata have to be performed, these metadata can be saved (_Annotation Files/save annotations_). The metadata can then be accepted and finalized; and the selected files can next be validated. Within this validation step, all annotations are verified:
 
-http://wiki.pepshell.googlecode.com/git/meta_data_2.png
+![](https://github.com/compomics/pepshell/wiki/meta_data_2.png)
 
 If there is an annotation error, re-annotation is possible by clicking on the error. Once all files passed the validation, one can continue; the data will now be prepared for further processing.
 
 If the data are loaded and the metadata is added, the projects/experiments to analyse can be selected:
 
-http://wiki.pepshell.googlecode.com/git/select_projects_3.png
+![](https://github.com/compomics/pepshell/wiki/select_projects_3.png)
 
 The reference project and the experiments needed can be selected. For this example, a recombinant B-Raf protein was used. The sequence of this protein can be loaded separately by checking the _use own fasta file_ box and adding the associated fasta-file which can be found together with the test dataset files.
 
@@ -275,19 +275,19 @@ The reference project and the experiments needed can be selected. For this examp
 
 Once the data are loaded, they are ready for visualization. In our demo test set, we used our own fasta-file which contains the sequence of a recombinant B-Raf protein. This sequence can be found as accession `gi00000021`. To retrieve domain information of this accession, we have to re-annotate `gi00000021` to B-Raf. This can be done by: _view options/accession/set mask for accessions…_ !UniProt ID `P15056` has to be chosen. This is the accession of human B-Raf.
 
-http://wiki.pepshell.googlecode.com/git/accession_masking.png
+![](https://github.com/compomics/pepshell/wiki/accession_masking.png)
 
-http://wiki.pepshell.googlecode.com/git/comparison_main_example.png
+![](https://github.com/compomics/pepshell/wiki/comparison_main_example.png)
 
 The upper part of the panel shows the results of the reference experiments. In the demo test set, the reference experiment is a full digestion of human B-Raf.
 
-http://wiki.pepshell.googlecode.com/git/comparison_reference_example.png
+![](https://github.com/compomics/pepshell/wiki/comparison_reference_example.png)
 
 The delineation of the known domains is shown in green. For B-Raf, these are the Ras Binding Domain (RBD) and the Protein Kinase Domain (KD). The identified peptides are mapped on the first bar. The second bar is colored according to the hydrophobicity of the residues. Other coloring options can be chosen.
 
 The middle part of the panel gives the results of the separate experiments.
 
-http://wiki.pepshell.googlecode.com/git/comparison_experiments_example.png
+![](https://github.com/compomics/pepshell/wiki/comparison_experiments_example.png)
 
 The experiment title can be changed by clicking on this title. The identified peptides can either be colored according to the peak intensity or light over heavy labelled ratio.
 
