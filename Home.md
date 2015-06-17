@@ -1,5 +1,5 @@
-Welcome to the pepshell wiki!
+Welcome to the Pepshell wiki!
 
 This wiki consists of the following pages:
-  * [[Manual|Manual]]
-  * [[Developer manual|DeveloperManual]]
+  * [[Manual: extensive howto with screenshots and example usage|Manual]]
+  * [[Developer manual: use Pepshell as maven dependency|DeveloperManual]]
