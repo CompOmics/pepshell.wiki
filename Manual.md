@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Table of contents](#table-of-contents)
+  * [Table of contents](#table-of-contents)
   * [PepShell description, requirements, and first start-up](#pepshell-description-requirements-and-first-start-up)
     * [Requirements](#requirements)
     * [System settings](#system-settings)
