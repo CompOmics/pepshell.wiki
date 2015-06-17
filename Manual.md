@@ -49,7 +49,7 @@ You can also select some options that affect the start-up of PepShell, for examp
 
 Supported formats are identified by their extension. PepShell currently supports HDXchange formatted files (`.hdx`) in this way. Unknown extensions will not be recognized by default, and cannot be loaded automatically. 
 
-In order to load such unsupported format files, it is sufficient if you provide metadata about your file(s) so PepShell can read these files. More details about adding metadata can be found [#Adding_metadata_about_files here]. Do note that while this approach for reading data files offers considerable flexibility regarding the formatting, highly heterogeneous data will most likely not be parseable. PepShell will currently read only text files, so spreadsheet files should first be _saved as_ or exported in a tab-delimited or similarly formatted text file. 
+In order to load such unsupported format files, it is sufficient if you provide metadata about your file(s) so PepShell can read these files. More details about adding metadata can be found [here](#adding-metadata-about-files). Do note that while this approach for reading data files offers considerable flexibility regarding the formatting, highly heterogeneous data will most likely not be parseable. PepShell will currently read only text files, so spreadsheet files should first be _saved as_ or exported in a tab-delimited or similarly formatted text file. 
 
 Do note that an [example data file](http://genesis.ugent.be/pepshell/testfiles/) is provided see [further](#an-example).
 
@@ -119,7 +119,7 @@ Grouping experiments in PepShell implies that these experiments should be treate
 
 PepShell has two ways of retrieving additional data, dynamic and static. The main difference between these is that while fetching dynamic data, PepShell cannot display data that have not been downloaded yet. In the case of some web services, such data retrieval can easily take seconds. Meanwhile, PepShell will display the already available information and update the visualisations as soon as more data become available. In the optional loading steps (screenshot), static data retrieval can however be switched on, forcing online data retrieval to be executed first, and all retrieved data to be loaded in the program. In effect, we move all possible loading times to the front of the usage lifetime, lengthening start-up time but ensuring immediate display of all relevant data during use.
 
-By default, PepShell will follow a standard series of steps to get the relevant information. These are (in the given order) conversion of the input accession numbers to !UniProt accession numbers, adding domain information, adding protein database information, and finally executing a CP-DT analysis of the proteins (if CP-DT was previously allowed to be installed by PepShell).
+By default, PepShell will follow a standard series of steps to get the relevant information. These are (in the given order) conversion of the input accession numbers to UniProt accession numbers, adding domain information, adding protein database information, and finally executing a CP-DT analysis of the proteins (if CP-DT was previously allowed to be installed by PepShell).
 
 ### The order the steps are executed in
 
@@ -131,7 +131,7 @@ In the above example, the accession masking (forcing PepShell to display an acce
 
 Adding additional steps
 
-Own defined steps can be added to PepShell. This is described in detail [DeveloperManual here] with an example to follow. 
+Own defined steps can be added to PepShell. This is described in detail [here](https://github.com/compomics/pepshell/wiki/DeveloperManual) with an example to follow. 
 
 [Go to top of page](#table-of-contents)
 
@@ -217,7 +217,7 @@ PepShell also creates some configuration files in the home folder of the current
 
 # Expanding on the base program (plugins and modding)
 
-For a detailed guide on how to expand the functionality and make alterations to the source code, please look [DeveloperManual here].
+For a detailed guide on how to expand the functionality and make alterations to the source code, please look [here](https://github.com/compomics/pepshell/wiki/DeveloperManual).
 
 [Go to top of page](#table-of-contents)
 
@@ -225,7 +225,7 @@ For a detailed guide on how to expand the functionality and make alterations to 
 
 # An example
 
-On the PepShell website, a real dataset which will be used in this section as a demo that walks the potential user through PepShell can be found. This dataset can also be found [http://genesis.ugent.be/pepshell/testfiles/ here].
+On the PepShell website, a real dataset which will be used in this section as a demo that walks the potential user through PepShell can be found. This dataset can also be found [here](http://genesis.ugent.be/pepshell/testfiles/).
 
 ## Biological background of the dataset
 
@@ -285,7 +285,7 @@ The reference project and the experiments needed can be selected. For this examp
 
 ## Visualization of the data
 
-Once the data are loaded, they are ready for visualization. In our demo test set, we used our own fasta-file which contains the sequence of a recombinant B-Raf protein. This sequence can be found as accession `gi00000021`. To retrieve domain information of this accession, we have to re-annotate `gi00000021` to B-Raf. This can be done by: _view options/accession/set mask for accessions…_ !UniProt ID `P15056` has to be chosen. This is the accession of human B-Raf.
+Once the data are loaded, they are ready for visualization. In our demo test set, we used our own fasta-file which contains the sequence of a recombinant B-Raf protein. This sequence can be found as accession `gi00000021`. To retrieve domain information of this accession, we have to re-annotate `gi00000021` to B-Raf. This can be done by: _view options/accession/set mask for accessions…_ UniProt ID `P15056` has to be chosen. This is the accession of human B-Raf.
 
 ![](https://github.com/compomics/pepshell/wiki/accession_masking.png)
 
