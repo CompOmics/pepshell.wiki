@@ -21,4 +21,3 @@ and the following repository in your _pom.xml_ file:
 ```
 
 [Go to top of page](#use-pepshell-as-maven-dependency)
-----
