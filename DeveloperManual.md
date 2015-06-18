@@ -1,6 +1,9 @@
-# Use PepShell as Maven dependency
+# Developer manual
+
+## Use PepShell as Maven dependency
 
 Include the following dependency
+
 ```
     <dependency>
         <groupId>com.compomics</groupId>
@@ -8,7 +11,9 @@ Include the following dependency
         <version>X.Y</version>
     </dependency>
 ```
+
 and the following repository in your _pom.xml_ file:
+
 ```
     <repositories>                   
         <repository>
